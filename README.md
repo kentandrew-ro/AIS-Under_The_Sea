@@ -5,8 +5,8 @@ Under the Sea is an interactive scroller website created in advocacy of SDG 14: 
 This website was created in fulfillment of the GE-FEL-AIS (Artificial Intelligence in Society - General Free Elective) course at the University of San Carlos. This web project was developed using Artificial Intelligence (AI).
 
 * **Course:** GE-FEL-AIS - Artificial Intelligence in Society
-* **Instructor:** **(FILL IN)**
-* **Semester:** **(FILL IN)**
+* **Instructor:** Ms. Karen Kim Tan
+* **Semester:** 1st Semester, AY 2026-2027
 * **Live Demo:** [Link to deployed site]**(FILL IN)**
 
 ---
