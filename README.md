@@ -7,7 +7,7 @@ This website was created in fulfillment of the GE-FEL-AIS (Artificial Intelligen
 * **Course:** GE-FEL-AIS - Artificial Intelligence in Society
 * **Instructor:** Ms. Karen Kim Tan
 * **Semester:** 1st Semester, AY 2026-2027
-* **Live Demo:** [Link to deployed site]**(FILL IN)**
+* **Live Demo:** [Under the Sea](https://underthesea.dcism.org)
 
 ---
 
