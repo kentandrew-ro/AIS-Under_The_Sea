@@ -138,11 +138,11 @@ AIS-Under_The_Sea/
 ---
 
 ## Team Members
-* **Aliya Jayme** – **(ROLE)** – [GitHub](https://github.com)
-* **Andrea Keisha To Chip** – **(ROLE)** – [GitHub](https://github.com)
-* **Enoch Matugas** – **(ROLE)** – [GitHub](https://github.com)
-* **Kent Rojas** – **(ROLE)** – [GitHub](https://github.com)
-* **Vhea Canicula** – **(ROLE)** – [GitHub](https://github.com)
+* **Aliya Jayme** – **(ROLE)** – [GitHub](https://github.com/liyajayme)
+* **Andrea Keisha To Chip** – **(ROLE)** – [GitHub](https://github.com/ShadowZarina)
+* **Enoch Matugas** – **(ROLE)** – [GitHub](https://github.com/Herondonor)
+* **Kent Rojas** – **(ROLE)** – [GitHub](https://github.com/kentandrew-ro)
+* **Vhea Canicula** – **(ROLE)** – [GitHub](https://github.com/heavyy11)
 
 ---
 
