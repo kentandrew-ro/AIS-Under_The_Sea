@@ -22,7 +22,7 @@ This website was created in fulfillment of the GE-FEL-AIS (Artificial Intelligen
 
 ---
 
-## Features  **(ADD MORE WHERE NEEDED)**
+## Features
 * **Interactive Ocean Scroller:** Users scroll down the page to dive through the different zones of the ocean, starting with an introduction to SDG 14 and an invitation to "start a dive".
 * **Multiple Biomes:** Users can use the arrow buttons at the sides of the screen to switch between the Deep Ocean, Coral Reef, and Polar Seas biomes. Each biome has its own background, color scheme, information, animals, games, and actionable steps.
 * **Ocean Cleanup Challenge:** Users identify and select trash from a collection of items. The game then explains how each piece of garbage harms marine life and the environment.
@@ -33,21 +33,74 @@ This website was created in fulfillment of the GE-FEL-AIS (Artificial Intelligen
 
 ---
 
-## Screenshots **(ADD SCREENSHOTS)**
+## Screenshots
+<table align="center">
+  <tr><th align="center">Home Page</th></tr>
+  <tr><td align="center">
+    <img width="800" alt="Home Page" src="https://github.com/user-attachments/assets/1a7d7b10-30cb-4974-b459-ddd2064c3648" />
+  </td></tr>
+</table>
 
-| Home Page |
-| :---: |
-| *(Add screenshot here)* |
-| Ocean Zones |
-| *(Add screenshot here)* |
-| Ocean Cleanup Challenge |
-| *(Add screenshot here)* |
-| Coral Reef and Polar Seas Biomes |
-| *(Add screenshot here)* |
-| Mascot Chatbot |
-| *(Add screenshot here)* |
-| Quiz |
-| *(Add screenshot here)* |
+<table align="center">
+  <tr><th align="center">Ocean Zones</th></tr>
+  <tr><td align="center">
+    <img width="300" alt="Ocean Zones 1" src="https://github.com/user-attachments/assets/69d67ece-68c5-4454-a5b3-30f7e826199e" />
+  </td></tr>
+  <tr><td align="center">
+    <img width="800" alt="Ocean Zones 2" src="https://github.com/user-attachments/assets/8e325623-45ee-4f62-a076-c12b9b1b8987" />
+  </td></tr>
+  <tr><td align="center">
+    <img width="800" alt="Ocean Zones 3" src="https://github.com/user-attachments/assets/a7b677d3-d780-4845-a42c-41e410cbb64c" />
+  </td></tr>
+  <tr><td align="center">
+    <img width="800" alt="Ocean Zones 4" src="https://github.com/user-attachments/assets/5a1c9bbb-e56e-49e5-bcbd-8267ce48119c" />
+  </td></tr>
+</table>
+
+<table align="center">
+  <tr><th align="center">Ocean Cleanup Challenge</th></tr>
+  <tr><td align="center">
+    <img width="800" alt="Ocean Cleanup Challenge" src="https://github.com/user-attachments/assets/5d840e95-0a81-481e-8edd-562d1c6317c3" />
+  </td></tr>
+</table>
+
+<table align="center">
+  <tr><th align="center">Steps to Take</th></tr>
+  <tr><td align="center">
+    <img width="800" alt="Steps to Take" src="https://github.com/user-attachments/assets/961324fb-f9b4-4591-9506-71096149f354" />
+  </td></tr>
+</table>
+
+<table align="center">
+  <tr><th align="center">Coral Reef Biome</th></tr>
+  <tr><td align="center">
+    <img width="800" alt="Coral Reef Biome" src="https://github.com/user-attachments/assets/e864f9cf-f465-469e-8de0-f5e0c4a27cf3" />
+  </td></tr>
+</table>
+
+<table align="center">
+  <tr><th align="center">Polar Seas Biome</th></tr>
+  <tr><td align="center">
+    <img width="800" alt="Polar Seas Biome" src="https://github.com/user-attachments/assets/27959321-7ca5-4169-96d8-57f032c03d39" />
+  </td></tr>
+</table>
+
+<table align="center">
+  <tr><th align="center">Mascot Chatbot</th></tr>
+  <tr><td align="center">
+    <img width="500" alt="Mascot Chatbot 1" src="https://github.com/user-attachments/assets/f1573264-3eab-491e-a9cd-ee9e4cf84927" />
+  </td></tr>
+  <tr><td align="center">
+    <img width="500" alt="Mascot Chatbot 2" src="https://github.com/user-attachments/assets/efd9bf00-2161-4f62-bbd9-3332fe1e0d84" />
+  </td></tr>
+</table>
+
+<table align="center">
+  <tr><th align="center">Quiz</th></tr>
+  <tr><td align="center">
+    <img width="500" alt="Quiz" src="https://github.com/user-attachments/assets/899db674-140a-4992-88aa-3c1192c33ae0" />
+  </td></tr>
+</table>
 
 ---
 
@@ -73,7 +126,7 @@ Follow these instructions to run a local copy of the project on your machine for
 
 ### Prerequisites
 Make sure you have the following installed:
-* [Node.js](https://nodejs.org) (v18 or higher) **(TO BE CHECKED BY US)**
+* [Node.js](https://nodejs.org) (v18 or higher)
 * [Git](https://git-scm.com)
 * A [Google AI Studio API key](https://aistudio.google.com/apikey)
 
@@ -138,15 +191,15 @@ AIS-Under_The_Sea/
 ---
 
 ## Team Members
-* **Aliya Jayme** – **(ROLE)** – [GitHub](https://github.com/liyajayme)
-* **Andrea Keisha To Chip** – **(ROLE)** – [GitHub](https://github.com/ShadowZarina)
-* **Enoch Matugas** – **(ROLE)** – [GitHub](https://github.com/Herondonor)
-* **Kent Rojas** – **(ROLE)** – [GitHub](https://github.com/kentandrew-ro)
-* **Vhea Canicula** – **(ROLE)** – [GitHub](https://github.com/heavyy11)
+* **Aliya Jayme** – **Backend & AI Developer** – [GitHub](https://github.com/liyajayme)
+* **Andrea Keisha To Chip** – **Project Manager & Documentation Writer** – [GitHub](https://github.com/ShadowZarina)
+* **Enoch Matugas** – **Full-Stack Developer** – [GitHub](https://github.com/Herondonor)
+* **Kent Rojas** – **Full-Stack Developer** – [GitHub](https://github.com/kentandrew-ro)
+* **Vhea Canicula** – **Documentation Writer** – [GitHub](https://github.com/heavyy11)
 
 ---
 
-## Acknowledgments**(FILL IN)**
+## Acknowledgments**
 * [Google AI Studio](https://aistudio.google.com/) and Google Gemini for the AI-assisted development and the chatbot.
 * [NOAA Ocean Explorer](https://oceanexplorer.noaa.gov/) and the [United Nations SDG 14 targets](https://sdgs.un.org/goals/goal14) for the ocean information and sources used on the website.
 * Third-party APIs, icon libraries, or tutorials used.
